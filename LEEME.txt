@@ -1,0 +1,23 @@
+VOLTIA iCCM-4S - Software del Proyecto Integrador (Manufactura CAM)
+Autor: Brito Cabello, Hilario Rolando - hbritoc@ucvvirtual.edu.pe
+
+1) VOLTIA_Twin  (simulador / gemelo digital)
+   - Abrir VOLTIA_Twin/index.html con doble clic en Chrome o Edge. No requiere instalacion.
+   - Pulsar "Energizar el CCM" (activa el audio), luego "Cerrar interruptor general".
+   - Pestanas: Operacion (arranques, osciloscopio, temperatura de barras, sobrecarga,
+     cortocircuito), Fabricacion (ruta de 9 estaciones, Gantt, trazabilidad) y Negocio
+     (punto de equilibrio con deslizadores).
+   - Con internet carga las tipografias Barlow Condensed e IBM Plex Sans; sin internet usa
+     las fuentes del sistema y funciona igual.
+   - Recomendado: pantalla completa (F11) y audio activado.
+
+2) Simulaciones_VSCode  (calculos y figuras del informe)
+   - Abrir la carpeta en Visual Studio Code con la extension de Python.
+   - pip install -r requirements.txt
+   - Ejecutar en este orden:
+       python calculos_ccm.py         -> resultados_ccm.json (tablas 1, 4, 7 y 8)
+       python fea_estructura.py       -> FEA del bastidor y del soporte GPO-3
+       python arranque_motores.py     -> arranque DOL, Y-D, suave y VFD
+       python modelo_cad_planos.py    -> modelo CAD 3D, vista explosionada, plano y unifilar
+       python cam_tiempos_costos.py   -> codigo G (O1001, O1002), backplot, termico, Gantt, costos
+   - Las figuras se guardan en la carpeta figuras/.
